@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Botânica Online</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #6f9c66;
+      color: #2e402f;
+    }
+
+    header {
+      background-color: #0c150e;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #728972;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .card {
+      background-color: rgb(245, 242, 242);
+      width: 250px;
+      margin: 15px;
+      border-radius: 12px;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.2s;
+      
+        }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      margin: 10px;
+      font-size: 18px;
+    }
+
+    .card p {
+      margin: 10px;
+      font-size: 14px;
+    }
+
+    footer {
+      background-color: #3a5a40;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1> Impressão Botãnica</h1>
+    <p>Explore o fascinante mundo das plantas</p>
+  </header>
+
+  <nav>
+    <a href="#">Início</a>
+    <a href="#">Galeria</a>
+    <a href="#">Curiosidades</a>
+    <a href="#">Contato</a>
+  </nav>
+
+  <main class="container">
+    <div class="card">
+     <img src="imagem/rosa.jpg" alt="rosa">
+      <h3>Rosa</h3>
+      <p>Flor ornamental conhecida por sua beleza e perfume marcante.</p>
+    </div>
+
+    <div class="card">
+      <img src="imagem/girassol.jpg" alt="girassol">
+      <h3>Girassol</h3>
+      <p>Planta que acompanha o movimento do sol durante o dia.</p>
+    </div>
+
+    <div class="card">
+      <img src="imagem/samambaia.jpg" alt="samambaia">
+            <h3>Samambaia</h3>
+      <p>Planta antiga, sem flores, muito usada em decoração.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>Desenvolvido para estudos de Botânica </p>
+  </footer>
+</body>
+</html>
+<div id="acessibilidade" class="menu-acessibilidade">
+    <button id="botao-acessibilidade" class="btn btn-primary fw-bold
+    rotacao-botao">acessibilidade</button>
+    <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista">
+        <button id="aumentar-fonte" class="btn btn-primary fw-bold" aria-label="Aumentar
+        o tamanho da fonte">A+</button>
+        <button id="diminuir-fonte" class="btn btn-primary fw-bold" aria-label="Diminuir
+        o tamanho da fonte">A-</button>
+        <button id="alterna-contraste" class="btn btn-primary fw-bold"> <i class="bi
+        bi-shadows"></i></button>
+    </div>
+</div>
+<div id="acessibilidade" class="menu-acessibilidade">
+    <button id="botao-acessibilidade" class="btn btn-primary fw-bold rotacao-botao" aria-expanded="false">acessibilidade</button>
+</div>
